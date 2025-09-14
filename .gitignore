@@ -118,7 +118,7 @@ celerybeat-schedule
 celerybeat.pid
 
 # SageMath parsed files
-*.sage.py
+*.sage.pyvoiceMailRecVoiceMailReco - AI-Powered Voicemail vs Human Voice Classifier
 
 # Environments
 .env

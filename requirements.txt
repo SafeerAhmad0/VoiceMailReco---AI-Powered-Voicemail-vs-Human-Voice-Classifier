@@ -1,0 +1,6 @@
+librosa
+matplotlib
+numpy
+scikit-learn
+tensorflow
+pydub
